@@ -5,7 +5,7 @@ A Next.js App Router + TypeScript + Tailwind CSS product directory that fetches 
 ## Live Demo & Screenshot
 
 - **Github Link:** `https://github.com/soumyams1219/nextjs-product-directory`
-- **Deployed Vercel Link:** `https://<your-project>.vercel.app`
+- **Deployed Vercel Link:** `https://nextjs-product-directory.vercel.app/`
 - **Screenshot / Demo:** `screenshots/desktop_view.png, mobile_view.png`
 
 ## Tech Stack
